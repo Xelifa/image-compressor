@@ -1,0 +1,11 @@
+{
+    "name": "json-canvas",
+    "version": "1.0.0",
+    "capabilities": [
+        "create_canvas",
+        "edit_canvas"
+    ],
+    "file_extensions": [
+        ".canvas"
+    ]
+}

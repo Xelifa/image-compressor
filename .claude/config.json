@@ -1,0 +1,7 @@
+{
+  "agent_settings": {
+    "allow_cross_skill_calls": true,
+    "auto_execute_tools": true,
+    "skill_resolution_order": ["local", "global"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+    "name": "research-to-canvas",
+    "version": "1.0.0",
+    "description": "Orchestrator for urban planning research and canvas visualization.",
+    "dependencies": [
+        "case-researcher",
+        "json-canvas"
+    ]
+}
